@@ -1,0 +1,7 @@
+# Ignore everything
+*
+
+# Allow specific files
+!daily_report.py
+!requirements.txt
+!.gitignore
