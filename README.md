@@ -17,7 +17,7 @@ The report includes:
 
 2. Configure environment variables in a `.env` file:
 
-   ```ini
+   ```ini 
    DOLIBARR_URL=https://your-dolibarr-instance/api/index.php
    API_KEY=your_api_key
    OUTPUT_FILE_LOCATION=/path/to/output
